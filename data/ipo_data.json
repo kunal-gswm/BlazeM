@@ -1,11 +1,53 @@
 {
   "metadata": {
     "source": "investorgain, chittorgarh",
-    "last_updated": "2026-11-30T15:03:15Z",
+    "last_updated": "2026-12-01T22:23:35Z",
     "status": "healthy",
-    "record_count": 12
+    "record_count": 15
   },
   "data": [
+    {
+      "issue_name": "Gujarat Victory Forging",
+      "ipo_type": "Mainboard",
+      "source": "investorgain",
+      "price_band": "",
+      "lot_size": "",
+      "issue_size": "-",
+      "issue_open": "2026-12-07",
+      "issue_close": "2026-12-09",
+      "allotment_date": "2026-12-10",
+      "listing_date": "2026-12-14",
+      "gmp": 0.0,
+      "gmp_percent": "",
+      "subscription_qib": null,
+      "subscription_nii": null,
+      "subscription_retail": null,
+      "subscription_total": null,
+      "subscription_applications": null,
+      "detail_url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
+      "scraped_at": "2026-12-01T22:23:17.298756+00:00Z"
+    },
+    {
+      "issue_name": "Shreyas Fabtech NSE SME",
+      "ipo_type": "Mainboard",
+      "source": "investorgain",
+      "price_band": "70",
+      "lot_size": "2,000",
+      "issue_size": "₹40.40 Cr",
+      "issue_open": "2026-12-07",
+      "issue_close": "2026-12-09",
+      "allotment_date": "2026-12-10",
+      "listing_date": "2026-12-14",
+      "gmp": 0.0,
+      "gmp_percent": "0.00%",
+      "subscription_qib": null,
+      "subscription_nii": null,
+      "subscription_retail": null,
+      "subscription_total": null,
+      "subscription_applications": null,
+      "detail_url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
+      "scraped_at": "2026-12-01T22:23:17.298847+00:00Z"
+    },
     {
       "issue_name": "Integris Medtech",
       "ipo_type": "Mainboard",
@@ -17,36 +59,78 @@
       "issue_close": "2026-12-08",
       "allotment_date": "2026-12-09",
       "listing_date": "2026-12-11",
-      "gmp": 49.0,
-      "gmp_percent": "10.36%",
+      "gmp": 22.0,
+      "gmp_percent": "4.65%",
       "subscription_qib": null,
       "subscription_nii": null,
       "subscription_retail": null,
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-      "scraped_at": "2026-11-30T15:02:54.939048+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.298911+00:00Z"
     },
     {
-      "issue_name": "Tmc Transformers (India)",
+      "issue_name": "Shree Balajee Tapes & Packaging NSE SME",
       "ipo_type": "Mainboard",
       "source": "investorgain",
-      "price_band": "",
-      "lot_size": "",
-      "issue_size": "₹550.00 Cr",
+      "price_band": "114",
+      "lot_size": "1,200",
+      "issue_size": "₹16.54 Cr",
       "issue_open": "2026-12-04",
       "issue_close": "2026-12-08",
       "allotment_date": "2026-12-09",
       "listing_date": "2026-12-11",
       "gmp": 0.0,
-      "gmp_percent": "",
+      "gmp_percent": "0.00%",
+      "subscription_qib": null,
+      "subscription_nii": null,
+      "subscription_retail": null,
+      "subscription_total": null,
+      "subscription_applications": null,
+      "detail_url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
+      "scraped_at": "2026-12-01T22:23:17.298972+00:00Z"
+    },
+    {
+      "issue_name": "Tmc Transformers (India)",
+      "ipo_type": "Mainboard",
+      "source": "investorgain",
+      "price_band": "642",
+      "lot_size": "23",
+      "issue_size": "₹550.00 Cr",
+      "issue_open": "2026-12-04",
+      "issue_close": "2026-12-08",
+      "allotment_date": "2026-12-09",
+      "listing_date": "2026-12-11",
+      "gmp": 25.0,
+      "gmp_percent": "3.89%",
       "subscription_qib": null,
       "subscription_nii": null,
       "subscription_retail": null,
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-      "scraped_at": "2026-11-30T15:02:54.939226+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.299034+00:00Z"
+    },
+    {
+      "issue_name": "Travelstack Tech",
+      "ipo_type": "Mainboard",
+      "source": "investorgain",
+      "price_band": "175",
+      "lot_size": "85",
+      "issue_size": "₹662.65 Cr",
+      "issue_open": "2026-12-04",
+      "issue_close": "2026-12-08",
+      "allotment_date": "2026-12-09",
+      "listing_date": "2026-12-11",
+      "gmp": 0.0,
+      "gmp_percent": "0.00%",
+      "subscription_qib": null,
+      "subscription_nii": null,
+      "subscription_retail": null,
+      "subscription_total": null,
+      "subscription_applications": null,
+      "detail_url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
+      "scraped_at": "2026-12-01T22:23:17.299092+00:00Z"
     },
     {
       "issue_name": "Vishwas Refoils & Consumer BSE SME",
@@ -67,7 +151,7 @@
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-      "scraped_at": "2026-11-30T15:02:54.939331+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.299146+00:00Z"
     },
     {
       "issue_name": "Encube Ethicals",
@@ -80,15 +164,15 @@
       "issue_close": "2026-12-07",
       "allotment_date": "2026-12-08",
       "listing_date": "2026-12-10",
-      "gmp": 170.0,
-      "gmp_percent": "25.88%",
+      "gmp": 180.0,
+      "gmp_percent": "27.40%",
       "subscription_qib": null,
       "subscription_nii": null,
       "subscription_retail": null,
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-      "scraped_at": "2026-11-30T15:02:54.939439+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.299206+00:00Z"
     },
     {
       "issue_name": "Monomark Engineering",
@@ -101,15 +185,15 @@
       "issue_close": "2026-12-04",
       "allotment_date": "2026-12-07",
       "listing_date": "2026-12-09",
-      "gmp": 17.0,
-      "gmp_percent": "26.15%",
+      "gmp": 15.0,
+      "gmp_percent": "23.08%",
       "subscription_qib": null,
       "subscription_nii": null,
       "subscription_retail": null,
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-      "scraped_at": "2026-11-30T15:02:54.939534+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.299283+00:00Z"
     },
     {
       "issue_name": "Swara Baby Products",
@@ -122,15 +206,15 @@
       "issue_close": "2026-12-04",
       "allotment_date": "2026-12-07",
       "listing_date": "2026-12-09",
-      "gmp": 1.5,
-      "gmp_percent": "1.35%",
+      "gmp": 1.0,
+      "gmp_percent": "0.90%",
       "subscription_qib": null,
       "subscription_nii": null,
       "subscription_retail": null,
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-      "scraped_at": "2026-11-30T15:02:54.939624+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.299340+00:00Z"
     },
     {
       "issue_name": "Matangi Rubber",
@@ -143,15 +227,15 @@
       "issue_close": "2026-12-03",
       "allotment_date": "2026-12-04",
       "listing_date": "2026-12-08",
-      "gmp": 28.0,
-      "gmp_percent": "16.28%",
-      "subscription_qib": null,
-      "subscription_nii": null,
-      "subscription_retail": null,
-      "subscription_total": null,
-      "subscription_applications": null,
+      "gmp": 34.0,
+      "gmp_percent": "19.77%",
+      "subscription_qib": "10.52x",
+      "subscription_nii": "11.42x",
+      "subscription_retail": "8.47x",
+      "subscription_total": "9.68x",
+      "subscription_applications": "2,05,616",
       "detail_url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-      "scraped_at": "2026-11-30T15:02:54.939711+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.299397+00:00Z"
     },
     {
       "issue_name": "A J Packaging NSE SME",
@@ -172,7 +256,7 @@
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
-      "scraped_at": "2026-11-30T15:02:54.939804+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.299450+00:00Z"
     },
     {
       "issue_name": "Airpro Technology NSE SME",
@@ -185,42 +269,21 @@
       "issue_close": "2026-12-01",
       "allotment_date": "2026-12-02",
       "listing_date": "2026-12-04",
-      "gmp": 3.0,
-      "gmp_percent": "3.03%",
+      "gmp": 0.0,
+      "gmp_percent": "0.00%",
       "subscription_qib": null,
       "subscription_nii": null,
       "subscription_retail": null,
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/",
-      "scraped_at": "2026-11-30T15:02:54.939899+00:00Z"
-    },
-    {
-      "issue_name": "Foodlink F&B Holdings",
-      "ipo_type": "Mainboard",
-      "source": "investorgain",
-      "price_band": "191",
-      "lot_size": "78",
-      "issue_size": "₹360.76 Cr",
-      "issue_open": "2026-11-26",
-      "issue_close": "2026-11-30",
-      "allotment_date": "2026-12-01",
-      "listing_date": "2026-12-03",
-      "gmp": 1.0,
-      "gmp_percent": "0.52%",
-      "subscription_qib": null,
-      "subscription_nii": null,
-      "subscription_retail": null,
-      "subscription_total": null,
-      "subscription_applications": null,
-      "detail_url": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/",
-      "scraped_at": "2026-11-30T15:02:54.939992+00:00Z"
+      "scraped_at": "2026-12-01T22:23:17.299505+00:00Z"
     },
     {
       "issue_name": "Tmc Transformers (India) Ltd.",
       "ipo_type": "Mainboard",
       "source": "chittorgarh",
-      "price_band": "",
+      "price_band": "611.00 to 642.00",
       "lot_size": "",
       "issue_size": "",
       "issue_open": "2026-12-04",
@@ -235,7 +298,7 @@
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
-      "scraped_at": "2026-11-30T15:02:59.827937+00:00Z"
+      "scraped_at": "2026-12-01T22:23:20.370575+00:00Z"
     },
     {
       "issue_name": "Monomark Engineering (India) Ltd.",
@@ -256,7 +319,7 @@
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
-      "scraped_at": "2026-11-30T15:02:59.828052+00:00Z"
+      "scraped_at": "2026-12-01T22:23:20.370639+00:00Z"
     }
   ]
 }
