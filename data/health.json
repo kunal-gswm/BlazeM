@@ -9,7 +9,7 @@
   },
   "market_breadth": {
     "status": "healthy",
-    "updated_at": "2026-12-04T05:02:24Z"
+    "updated_at": "2026-12-04T14:00:47Z"
   },
   "earnings_calendar": {
     "status": "failed",
@@ -17,38 +17,38 @@
   },
   "global_indices": {
     "status": "healthy",
-    "updated_at": "2026-12-04T05:02:21Z"
+    "updated_at": "2026-12-04T14:00:46Z"
   },
   "sector_performance": {
     "status": "healthy",
-    "updated_at": "2026-12-03T03:34:13Z"
+    "updated_at": "2026-12-04T14:01:21Z"
   },
   "market_sentiment": {
     "status": "healthy",
-    "updated_at": "2026-12-04T05:02:48Z"
+    "updated_at": "2026-12-04T14:01:22Z"
   },
   "high_low": {
     "status": "healthy",
-    "updated_at": "2026-12-03T03:34:15Z"
+    "updated_at": "2026-12-04T14:01:23Z"
   },
   "ipos": {
     "status": "healthy",
-    "updated_at": "2026-12-04T05:02:46Z"
+    "updated_at": "2026-12-04T14:01:20Z"
   },
   "commodities": {
     "status": "healthy",
-    "updated_at": "2026-12-04T05:02:51Z"
+    "updated_at": "2026-12-04T14:01:24Z"
   },
   "currency": {
     "status": "healthy",
-    "updated_at": "2026-12-04T05:02:53Z"
+    "updated_at": "2026-12-04T14:01:25Z"
   },
   "volume_shocker": {
     "status": "failed",
-    "updated_at": "2026-12-04T05:02:53Z"
+    "updated_at": "2026-12-04T14:01:26Z"
   },
   "circuit_breakers": {
     "status": "healthy",
-    "updated_at": "2026-12-04T05:02:53Z"
+    "updated_at": "2026-12-04T14:01:27Z"
   }
 }
