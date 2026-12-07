@@ -1,79 +1,79 @@
 {
   "metadata": {
     "source": "nse_india",
-    "last_updated": "2026-12-04T14:01:21Z",
+    "last_updated": "2026-12-07T14:54:50Z",
     "status": "healthy",
     "record_count": 10
   },
   "data": [
     {
       "symbol": "NIFTY IT",
-      "lastPrice": 32923.9,
-      "percentChange": 1.94,
-      "change": 626.95,
-      "status": "up"
-    },
-    {
-      "symbol": "NIFTY PSU BANK",
-      "lastPrice": 9596.7,
-      "percentChange": 1.94,
-      "change": 182.9,
-      "status": "up"
-    },
-    {
-      "symbol": "NIFTY PVT BANK",
-      "lastPrice": 31846.1,
-      "percentChange": 1.44,
-      "change": 452.8,
-      "status": "up"
-    },
-    {
-      "symbol": "NIFTY BANK",
-      "lastPrice": 64118.75,
-      "percentChange": 1.33,
-      "change": 843.05,
-      "status": "up"
-    },
-    {
-      "symbol": "NIFTY FMCG",
-      "lastPrice": 49210.1,
-      "percentChange": 0.84,
-      "change": 408.95,
-      "status": "up"
-    },
-    {
-      "symbol": "NIFTY MEDIA",
-      "lastPrice": 1692.7,
-      "percentChange": 0.1,
-      "change": 1.75,
-      "status": "up"
-    },
-    {
-      "symbol": "NIFTY REALTY",
-      "lastPrice": 954.85,
-      "percentChange": 0.1,
-      "change": 1,
+      "lastPrice": 34443.95,
+      "percentChange": 4.62,
+      "change": 1520.05,
       "status": "up"
     },
     {
       "symbol": "NIFTY PHARMA",
-      "lastPrice": 29840.55,
-      "percentChange": -0.17,
-      "change": -50.25,
-      "status": "down"
+      "lastPrice": 30337.15,
+      "percentChange": 1.66,
+      "change": 496.6,
+      "status": "up"
     },
     {
       "symbol": "NIFTY METAL",
-      "lastPrice": 11801.2,
-      "percentChange": -0.19,
-      "change": -22.6,
-      "status": "down"
+      "lastPrice": 11975.55,
+      "percentChange": 1.48,
+      "change": 174.35,
+      "status": "up"
+    },
+    {
+      "symbol": "NIFTY PSU BANK",
+      "lastPrice": 9700.65,
+      "percentChange": 1.08,
+      "change": 103.95,
+      "status": "up"
+    },
+    {
+      "symbol": "NIFTY FMCG",
+      "lastPrice": 49622.25,
+      "percentChange": 0.84,
+      "change": 412.15,
+      "status": "up"
     },
     {
       "symbol": "NIFTY AUTO",
-      "lastPrice": 27954.1,
-      "percentChange": -0.62,
-      "change": -174.8,
+      "lastPrice": 28119.35,
+      "percentChange": 0.59,
+      "change": 165.25,
+      "status": "up"
+    },
+    {
+      "symbol": "NIFTY BANK",
+      "lastPrice": 64265.6,
+      "percentChange": 0.23,
+      "change": 146.85,
+      "status": "up"
+    },
+    {
+      "symbol": "NIFTY MEDIA",
+      "lastPrice": 1692.75,
+      "percentChange": 0,
+      "change": 0.05,
+      "status": "flat"
+    },
+    {
+      "symbol": "NIFTY PVT BANK",
+      "lastPrice": 31809.1,
+      "percentChange": -0.12,
+      "change": -37,
+      "status": "down"
+    },
+    {
+      "symbol": "NIFTY REALTY",
+      "lastPrice": 935.4,
+      "percentChange": -2.04,
+      "change": -19.45,
       "status": "down"
     }
   ]
