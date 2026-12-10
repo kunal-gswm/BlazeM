@@ -1161,15 +1161,15 @@
   },
   "mehta hitech": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "milestone gears": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "mother agri food bse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "incred holdings": {
     "open_notified": true,
@@ -1190,5 +1190,13 @@
   "shree balajee tapes & packaging nse smecallotted": {
     "open_notified": false,
     "closed_notified": true
+  },
+  "social worth technologies": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "lalbaba engineering": {
+    "open_notified": true,
+    "closed_notified": false
   }
 }
