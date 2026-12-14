@@ -1,11 +1,25 @@
 {
   "metadata": {
     "source": "NSE API",
-    "last_updated": "2026-11-27T21:53:15Z",
+    "last_updated": "2026-12-14T04:18:40Z",
     "status": "healthy",
-    "record_count": 172
+    "record_count": 174
   },
   "data": [
+    {
+      "buyValue": 15314.1,
+      "category": "DII",
+      "date": "11-Dec-2026",
+      "netValue": 1272.32,
+      "sellValue": 14041.78
+    },
+    {
+      "buyValue": 13120.61,
+      "category": "FII/FPI",
+      "date": "11-Dec-2026",
+      "netValue": -444.45,
+      "sellValue": 13565.06
+    },
     {
       "buyValue": 17263.65,
       "category": "DII",

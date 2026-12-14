@@ -1,11 +1,11 @@
 {
   "corporate_actions": {
     "status": "failed",
-    "updated_at": "2026-12-13T05:08:20Z"
+    "updated_at": "2026-12-14T04:18:41Z"
   },
   "fii_dii": {
-    "status": "failed",
-    "updated_at": "2026-12-13T05:08:19Z"
+    "status": "healthy",
+    "updated_at": "2026-12-14T04:18:40Z"
   },
   "market_breadth": {
     "status": "healthy",
@@ -13,7 +13,7 @@
   },
   "earnings_calendar": {
     "status": "failed",
-    "updated_at": "2026-12-13T05:08:21Z"
+    "updated_at": "2026-12-14T04:18:42Z"
   },
   "global_indices": {
     "status": "healthy",
