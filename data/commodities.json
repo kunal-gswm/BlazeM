@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "Yahoo Finance",
-    "last_updated": "2026-12-11T20:37:07Z",
+    "last_updated": "2026-12-14T20:34:48Z",
     "status": "healthy",
     "record_count": 7
   },
@@ -9,51 +9,51 @@
     {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3741.6,
-      "change": 69.1,
-      "change_pct": 1.88
+      "price": 3686.7,
+      "change": -35.0,
+      "change_pct": -0.94
     },
     {
       "symbol": "SI=F",
       "name": "Silver",
-      "price": 43.67,
-      "change": 0.92,
-      "change_pct": 2.15
+      "price": 42.05,
+      "change": -1.28,
+      "change_pct": -2.94
     },
     {
       "symbol": "CL=F",
       "name": "Crude Oil (WTI)",
-      "price": 76.86,
-      "change": -2.95,
-      "change_pct": -3.7
+      "price": 77.66,
+      "change": -0.3,
+      "change_pct": -0.38
     },
     {
       "symbol": "BZ=F",
       "name": "Brent Crude",
-      "price": 82.66,
-      "change": -5.39,
-      "change_pct": -6.12
+      "price": 84.95,
+      "change": 0.99,
+      "change_pct": 1.18
     },
     {
       "symbol": "NG=F",
       "name": "Natural Gas",
-      "price": 4.012,
-      "change": -0.023,
-      "change_pct": -0.57
+      "price": 3.909,
+      "change": -0.006,
+      "change_pct": -0.15
     },
     {
       "symbol": "HG=F",
       "name": "Copper",
-      "price": 5.4755,
-      "change": -0.0055,
-      "change_pct": -0.1
+      "price": 5.3105,
+      "change": -0.114,
+      "change_pct": -2.1
     },
     {
       "symbol": "PL=F",
       "name": "Platinum",
-      "price": 1285.0,
-      "change": 17.7,
-      "change_pct": 1.4
+      "price": 1263.7,
+      "change": -12.9,
+      "change_pct": -1.01
     }
   ]
 }
