@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "Yahoo Finance",
-    "last_updated": "2026-12-16T15:11:57Z",
+    "last_updated": "2026-12-17T10:51:22Z",
     "status": "healthy",
     "record_count": 6
   },
@@ -9,44 +9,44 @@
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 6925.64,
-      "change": 31.88,
-      "change_pct": 0.46
+      "price": 6974.08,
+      "change": 80.32,
+      "change_pct": 1.17
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones Industrial Average",
-      "price": 47664.43,
-      "change": -54.46,
-      "change_pct": -0.11
+      "price": 47916.42,
+      "change": 197.53,
+      "change_pct": 0.41
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
-      "price": 23337.32,
-      "change": 228.43,
-      "change_pct": 0.99
+      "price": 23448.5,
+      "change": 339.61,
+      "change_pct": 1.47
     },
     {
       "symbol": "^VIX",
       "name": "CBOE Volatility Index",
-      "price": 25.2,
-      "change": -0.18,
-      "change_pct": -0.71
+      "price": 21.9,
+      "change": -1.85,
+      "change_pct": -7.79
     },
     {
       "symbol": "^NSEI",
       "name": "Nifty 50",
-      "price": 25666.7,
-      "change": -272.55,
-      "change_pct": -1.05
+      "price": 25660.25,
+      "change": 9.0,
+      "change_pct": 0.04
     },
     {
       "symbol": "^BSESN",
       "name": "BSE Sensex",
-      "price": 83528.36,
-      "change": -960.64,
-      "change_pct": -1.14
+      "price": 83527.41,
+      "change": -0.84,
+      "change_pct": -0.0
     }
   ]
 }
