@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "Yahoo Finance",
-    "last_updated": "2026-12-17T10:51:51Z",
+    "last_updated": "2026-12-18T10:25:34Z",
     "status": "healthy",
     "record_count": 5
   },
@@ -9,37 +9,37 @@
     {
       "symbol": "INR=X",
       "name": "USD / INR",
-      "rate": 92.09,
-      "change": 0.01,
-      "change_pct": 0.01
+      "rate": 92.31,
+      "change": 0.027,
+      "change_pct": 0.03
     },
     {
       "symbol": "EURINR=X",
       "name": "EUR / INR",
-      "rate": 98.6016,
-      "change": 0.3231,
-      "change_pct": 0.33
+      "rate": 98.9406,
+      "change": -0.1069,
+      "change_pct": -0.11
     },
     {
       "symbol": "GBPINR=X",
       "name": "GBP / INR",
-      "rate": 117.7169,
-      "change": 0.2552,
-      "change_pct": 0.22
+      "rate": 117.9276,
+      "change": -0.1451,
+      "change_pct": -0.12
     },
     {
       "symbol": "JPYINR=X",
       "name": "JPY / INR",
-      "rate": 0.5685,
-      "change": 0.0008,
-      "change_pct": 0.14
+      "rate": 0.5713,
+      "change": -0.0001,
+      "change_pct": -0.01
     },
     {
       "symbol": "EURUSD=X",
       "name": "EUR / USD",
-      "rate": 1.0708,
-      "change": 0.0033,
-      "change_pct": 0.31
+      "rate": 1.0723,
+      "change": -0.001,
+      "change_pct": -0.1
     }
   ]
 }

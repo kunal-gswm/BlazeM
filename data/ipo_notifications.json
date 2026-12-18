@@ -1213,19 +1213,19 @@
   },
   "dasra healthcare nse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "meta tech ventures bse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "alps digital devices nse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "paptech corp bse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "svatantra microfin": {
     "open_notified": true,
@@ -1268,6 +1268,18 @@
     "closed_notified": false
   },
   "alps digital devices nse smect": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "apar advertisers bse sme": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "ndr invit trust invit": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "anjali labtech": {
     "open_notified": true,
     "closed_notified": false
   }
