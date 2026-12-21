@@ -1237,11 +1237,11 @@
   },
   "carlsberg india": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "hotel polo towers": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "harit industries nse sme": {
     "open_notified": true,
@@ -1249,11 +1249,11 @@
   },
   "ujin pharma": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "appl containers": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "meta tech ventures bse smect": {
     "open_notified": true,
@@ -1282,5 +1282,17 @@
   "anjali labtech": {
     "open_notified": true,
     "closed_notified": false
+  },
+  "neptune holidays bse sme": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "ecofuel systems india nse sme": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "harit industries nse smect": {
+    "open_notified": false,
+    "closed_notified": true
   }
 }
