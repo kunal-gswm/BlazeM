@@ -1245,7 +1245,7 @@
   },
   "harit industries nse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "ujin pharma": {
     "open_notified": true,
@@ -1294,5 +1294,25 @@
   "harit industries nse smect": {
     "open_notified": false,
     "closed_notified": true
+  },
+  "supreet chemicals": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "maharaja polyfab bse sme": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "krishna buildspace": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "sagar defence engineering": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "apar advertisers bse smect": {
+    "open_notified": true,
+    "closed_notified": false
   }
 }
