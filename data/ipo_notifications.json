@@ -1273,15 +1273,15 @@
   },
   "apar advertisers bse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "ndr invit trust invit": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "anjali labtech": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "neptune holidays bse sme": {
     "open_notified": true,
@@ -1312,6 +1312,14 @@
     "closed_notified": false
   },
   "apar advertisers bse smect": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "ecofuel systems india nse smect": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "neptune holidays bse smect": {
     "open_notified": true,
     "closed_notified": false
   }
