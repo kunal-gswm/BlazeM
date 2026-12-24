@@ -1285,11 +1285,11 @@
   },
   "neptune holidays bse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "ecofuel systems india nse sme": {
     "open_notified": true,
-    "closed_notified": false
+    "closed_notified": true
   },
   "harit industries nse smect": {
     "open_notified": false,
@@ -1320,6 +1320,10 @@
     "closed_notified": false
   },
   "neptune holidays bse smect": {
+    "open_notified": true,
+    "closed_notified": false
+  },
+  "maharaja polyfab bse smect": {
     "open_notified": true,
     "closed_notified": false
   }
