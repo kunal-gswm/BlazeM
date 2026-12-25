@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "investorgain, chittorgarh",
-    "last_updated": "2026-12-24T11:15:58Z",
+    "last_updated": "2026-12-25T11:24:55Z",
     "status": "healthy",
-    "record_count": 11
+    "record_count": 8
   },
   "data": [
     {
@@ -25,28 +25,7 @@
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/",
-      "scraped_at": "2026-12-24T11:15:43.657616+00:00Z"
-    },
-    {
-      "issue_name": "Transline Technologies",
-      "ipo_type": "Mainboard",
-      "source": "investorgain",
-      "price_band": "265",
-      "lot_size": "56",
-      "issue_size": "₹429.07 Cr",
-      "issue_open": "2026-12-28",
-      "issue_close": "2026-12-30",
-      "allotment_date": "2026-12-31",
-      "listing_date": "2026-01-04",
-      "gmp": null,
-      "gmp_percent": "",
-      "subscription_qib": null,
-      "subscription_nii": null,
-      "subscription_retail": null,
-      "subscription_total": null,
-      "subscription_applications": null,
-      "detail_url": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
-      "scraped_at": "2026-12-24T11:15:43.657694+00:00Z"
+      "scraped_at": "2026-12-25T11:24:38.846299+00:00Z"
     },
     {
       "issue_name": "Oswal Cables",
@@ -67,7 +46,28 @@
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/oswal-cables-ipo/1942/",
-      "scraped_at": "2026-12-24T11:15:43.657744+00:00Z"
+      "scraped_at": "2026-12-25T11:24:38.846377+00:00Z"
+    },
+    {
+      "issue_name": "Transline Technologies",
+      "ipo_type": "Mainboard",
+      "source": "investorgain",
+      "price_band": "265",
+      "lot_size": "56",
+      "issue_size": "₹429.07 Cr",
+      "issue_open": "2026-12-28",
+      "issue_close": "2026-12-30",
+      "allotment_date": "2026-12-31",
+      "listing_date": "2026-01-04",
+      "gmp": null,
+      "gmp_percent": "",
+      "subscription_qib": null,
+      "subscription_nii": null,
+      "subscription_retail": null,
+      "subscription_total": null,
+      "subscription_applications": null,
+      "detail_url": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
+      "scraped_at": "2026-12-25T11:24:38.846430+00:00Z"
     },
     {
       "issue_name": "Shriram Food Industry",
@@ -88,28 +88,7 @@
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
-      "scraped_at": "2026-12-24T11:15:43.657791+00:00Z"
-    },
-    {
-      "issue_name": "Utazzo Services BSE SME",
-      "ipo_type": "Mainboard",
-      "source": "investorgain",
-      "price_band": "63",
-      "lot_size": "2,000",
-      "issue_size": "₹17.49 Cr",
-      "issue_open": "2026-12-28",
-      "issue_close": "2026-12-30",
-      "allotment_date": "2026-12-31",
-      "listing_date": "2026-01-04",
-      "gmp": null,
-      "gmp_percent": "",
-      "subscription_qib": null,
-      "subscription_nii": null,
-      "subscription_retail": null,
-      "subscription_total": null,
-      "subscription_applications": null,
-      "detail_url": "https://www.investorgain.com/gmp/utazzo-services-ipo/2301/",
-      "scraped_at": "2026-12-24T11:15:43.657838+00:00Z"
+      "scraped_at": "2026-12-25T11:24:38.846553+00:00Z"
     },
     {
       "issue_name": "Supreet Chemicals",
@@ -124,16 +103,16 @@
       "listing_date": "2026-12-30",
       "gmp": null,
       "gmp_percent": "",
-      "subscription_qib": "29.01x",
-      "subscription_nii": "125.06x",
-      "subscription_retail": "18.53x",
-      "subscription_total": "44.35x",
-      "subscription_applications": "16,41,496",
+      "subscription_qib": null,
+      "subscription_nii": null,
+      "subscription_retail": null,
+      "subscription_total": null,
+      "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
-      "scraped_at": "2026-12-24T11:15:43.657882+00:00Z"
+      "scraped_at": "2026-12-25T11:24:38.846629+00:00Z"
     },
     {
-      "issue_name": "Maharaja Polyfab BSE SMECT",
+      "issue_name": "Maharaja Polyfab BSE SME",
       "ipo_type": "Mainboard",
       "source": "investorgain",
       "price_band": "84",
@@ -151,7 +130,7 @@
       "subscription_total": null,
       "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/maharaja-polyfab-ipo/2417/",
-      "scraped_at": "2026-12-24T11:15:43.657923+00:00Z"
+      "scraped_at": "2026-12-25T11:24:38.846691+00:00Z"
     },
     {
       "issue_name": "Krishna Buildspace",
@@ -166,13 +145,13 @@
       "listing_date": "2026-12-30",
       "gmp": null,
       "gmp_percent": "",
-      "subscription_qib": "1.90x",
-      "subscription_nii": "9.95x",
-      "subscription_retail": "7.13x",
-      "subscription_total": "6.24x",
-      "subscription_applications": "2,07,523",
+      "subscription_qib": null,
+      "subscription_nii": null,
+      "subscription_retail": null,
+      "subscription_total": null,
+      "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
-      "scraped_at": "2026-12-24T11:15:43.657971+00:00Z"
+      "scraped_at": "2026-12-25T11:24:38.846737+00:00Z"
     },
     {
       "issue_name": "Sagar Defence Engineering",
@@ -187,55 +166,13 @@
       "listing_date": "2026-12-30",
       "gmp": null,
       "gmp_percent": "",
-      "subscription_qib": "1.47x",
-      "subscription_nii": "1.80x",
-      "subscription_retail": "2.82x",
-      "subscription_total": "1.80x",
-      "subscription_applications": "5,23,867",
+      "subscription_qib": null,
+      "subscription_nii": null,
+      "subscription_retail": null,
+      "subscription_total": null,
+      "subscription_applications": null,
       "detail_url": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/",
-      "scraped_at": "2026-12-24T11:15:43.658013+00:00Z"
-    },
-    {
-      "issue_name": "Ecofuel Systems India NSE SME",
-      "ipo_type": "Mainboard",
-      "source": "investorgain",
-      "price_band": "108",
-      "lot_size": "1,200",
-      "issue_size": "₹64.83 Cr",
-      "issue_open": "2026-12-21",
-      "issue_close": "2026-12-23",
-      "allotment_date": "2026-12-24",
-      "listing_date": "2026-12-29",
-      "gmp": null,
-      "gmp_percent": "",
-      "subscription_qib": null,
-      "subscription_nii": null,
-      "subscription_retail": null,
-      "subscription_total": null,
-      "subscription_applications": null,
-      "detail_url": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
-      "scraped_at": "2026-12-24T11:15:43.658053+00:00Z"
-    },
-    {
-      "issue_name": "Neptune Holidays BSE SME",
-      "ipo_type": "Mainboard",
-      "source": "investorgain",
-      "price_band": "72",
-      "lot_size": "1,600",
-      "issue_size": "₹33.18 Cr",
-      "issue_open": "2026-12-21",
-      "issue_close": "2026-12-23",
-      "allotment_date": "2026-12-24",
-      "listing_date": "2026-12-29",
-      "gmp": null,
-      "gmp_percent": "",
-      "subscription_qib": null,
-      "subscription_nii": null,
-      "subscription_retail": null,
-      "subscription_total": null,
-      "subscription_applications": null,
-      "detail_url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
-      "scraped_at": "2026-12-24T11:15:43.658095+00:00Z"
+      "scraped_at": "2026-12-25T11:24:38.846791+00:00Z"
     }
   ]
 }

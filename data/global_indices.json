@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "Yahoo Finance",
-    "last_updated": "2026-12-24T11:15:38Z",
+    "last_updated": "2026-12-25T11:24:34Z",
     "status": "healthy",
     "record_count": 6
   },
@@ -9,30 +9,30 @@
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7378.44,
-      "change": 62.56,
-      "change_pct": 0.86
+      "price": 7430.93,
+      "change": 52.79,
+      "change_pct": 0.72
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones Industrial Average",
-      "price": 50106.46,
-      "change": 336.53,
-      "change_pct": 0.68
+      "price": 50539.15,
+      "change": 439.91,
+      "change_pct": 0.88
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
-      "price": 25028.96,
-      "change": 286.8,
-      "change_pct": 1.16
+      "price": 25187.15,
+      "change": 157.36,
+      "change_pct": 0.63
     },
     {
       "symbol": "^VIX",
       "name": "CBOE Volatility Index",
-      "price": 15.61,
-      "change": -0.07,
-      "change_pct": -0.45
+      "price": 14.82,
+      "change": -0.86,
+      "change_pct": -5.48
     },
     {
       "symbol": "^NSEI",
